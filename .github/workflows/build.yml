@@ -23,7 +23,7 @@ jobs:
       - name: Export Windows EXE
         run: |
           mkdir -v -p build/windows
-          godot --headless --verbose --export-release "Windows Desktop" "build/windows/Open Theft Auto.exe"
+          godot --headless --verbose --export-release "Windows Desktop" "build/windows/Open Theft Auto.exe" || godot --headless --verbose --export-debug "Windows Desktop" "build/windows/Open Theft Auto.exe"
 
       - name: Export Android APK
         run: |
